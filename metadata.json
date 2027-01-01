@@ -1,0 +1,6 @@
+{
+  "name": "RiskDesk — Trading Risk & R:R Calculator",
+  "description": "Precision position sizing and risk-to-reward calculator supporting both Entry/Stop-Loss price method and Stop-Loss percentage method, with 1:2, 1:3, and custom target profit projections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
